@@ -8,6 +8,8 @@
   border: 1px solid var(--border-subtle, rgba(120, 125, 110, 0.2));
   margin-bottom: 12px;
   align-self: flex-start;
+  justify-self: start;
+  grid-column: 1 / -1;
 }
 
 .notes-mode-btn {
@@ -35,6 +37,8 @@
   gap: 10px;
   flex: 1;
   min-height: 0;
+  grid-column: 1 / -1;
+  min-width: 0;
 }
 
 .collab-cursors-bar {
